@@ -12,4 +12,5 @@
     <color name="verde">#0E4C27</color>
     <color name="blue">#2D3C59</color>
     <color name="yellow">#E5BA41</color>
+    <color name="mainText">#FE786B57</color>
 </resources>

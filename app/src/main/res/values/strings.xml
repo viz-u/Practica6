@@ -1,6 +1,6 @@
 <resources>
 
-    <string name="app_name">Practica4</string>
+    <string name="app_name">Practica6</string>
 
     <string name="welcome_text">Welcome to Popcorn Factory, home of the best series and movies. Just lay down, make some popcorn and enjoy!</string>
     <string name="welcome_description">Popcorn Cinema is a whole new way to watch movies.</string>
@@ -23,8 +23,6 @@
     <string name="madame">Madame Web</string>
     <string name="peliculas">Peliculas</string>
     <string name="series">Series</string>
-    <string name="tortas">Tortas</string>
-    <string name="sopas">Sopas</string>
 
 
 </resources>
